@@ -5,30 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NL Ajedrez Artesanal</title>
 <meta name="description" content="Ajedrez artesanal de madera y resina epoxi, hecho a mano en San Juan, Argentina. Tableros de 28, 32 y 36 cm con piezas de resina a juego. Armá el tuyo y consultalo por WhatsApp.">
-<meta name="theme-color" content="#0b0907">
+<meta name="theme-color" content="#0A0A0A">
 <meta property="og:title" content="NL Ajedrez Artesanal">
 <meta property="og:description" content="Tableros de madera y resina hechos a mano en San Juan, Argentina.">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="icon" href="img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"NL Ajedrez","description":"Ajedrez artesanal de madera y resina epoxi hecho a mano","address":{"@type":"PostalAddress","addressRegion":"San Juan","addressCountry":"AR"},"image":"img/hero.jpg"}</script>
 <style>
 /* VOICE occasion, premium and dark, in the style of the reference site the user chose
    IDEA a jeweller's display case at night: boards lit on black, brass details
    PICTURE the real board photo in the hero; the lit 3D board in the configurator
-   COLOUR near-black #0b0907, warm surfaces, brass #c9a96e accent, WhatsApp green; resin colour inside the configurator
-   TYPE Playfair Display + Inter
+   COLOUR brand manual: navy #0D1B3E 60%, black #0A0A0A 25%, silver #C0C8D8 10%, gold #B8975A 5%, WhatsApp green; resin colour inside the configurator
+   TYPE Cinzel (Georgia) titles, Cormorant Garamond italic taglines, Lato body (brand manual)
    LAYOUT laptop: copy left / photo right, trust bar, cards, stage + form, grid gallery, numbered timeline; phone: one column, sticky price bar */
-:root{color-scheme:dark;--bg:#0b0907;--bg2:#120f0c;--sf:#1a1612;--sf2:#221d18;--ink:#f5f0ea;--mute:#ada296;--line:#2c2520;--gold:#c9a96e;--gold2:#d8bb83;--wa:#25d366;--r:#b3202e;--w:#b0683a;--wl:#c47d4c;--rz:-26deg;--t:20px;--hh:72px}
+:root{color-scheme:dark;--bg:#0D1B3E;--bg2:#0A0A0A;--sf:#1A2F5E;--sf2:#22396d;--ink:#F4F6FA;--mute:#A9B3C6;--line:#2a3d6b;--silver:#C0C8D8;--gold:#B8975A;--gold2:#c9aa70;--wa:#25d366;--r:#b3202e;--w:#b0683a;--wl:#c47d4c;--rz:-26deg;--t:20px;--hh:72px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 12px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lato,Calibri,system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
-h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:20px}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:18px}
 p{margin:0}a{color:inherit}
-.acc{color:var(--gold);font-style:italic;font-weight:500}
+.acc{color:var(--gold);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:1.12em;letter-spacing:0}
 .wrap{max-width:1200px;margin:0 auto}
 .band{padding-block:clamp(56px,7vw,100px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
 .alt{background:var(--bg2)}
@@ -38,19 +38,19 @@ p{margin:0}a{color:inherit}
 .head p{color:var(--mute)}
 :where(a,button,input,textarea,summary):focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 /* header */
-header{position:fixed;inset:0 0 auto;z-index:50;background:#0b0907e0;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+header{position:fixed;inset:0 0 auto;z-index:50;background:#0D1B3Ee6;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
 .hd{max-width:1200px;margin:0 auto;min-height:var(--hh);display:flex;align-items:center;gap:18px;padding:8px max(4vw,16px)}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Playfair Display",serif;font-size:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Cinzel,Georgia,serif;font-size:20px}
 .logo img{height:42px;width:auto}
 nav{display:flex;gap:26px;align-items:center;margin-left:auto}
 nav a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
 nav a:hover{color:var(--ink)}
 .menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:2px solid var(--gold);cursor:pointer;transition:background .25s,color .25s,transform .25s}
-.btn.pri{background:var(--gold);color:#0b0907}.btn.pri:hover{background:var(--gold2);transform:translateY(-2px)}
-.btn.out{background:transparent;color:var(--gold)}.btn.out:hover{background:var(--gold);color:#0b0907}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font:600 15px Lato,Calibri,sans-serif;text-decoration:none;border:2px solid var(--gold);cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn.pri{background:var(--gold);color:#0A0A0A}.btn.pri:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--gold)}.btn.out:hover{background:var(--gold);color:#0A0A0A}
 .btn.wa{background:var(--wa);border-color:var(--wa);color:#08210f}.btn.wa:hover{filter:brightness(1.08)}
-nav .btn{min-height:42px;padding:0 20px;color:#0b0907}
+nav .btn{min-height:42px;padding:0 20px;color:#0A0A0A}
 /* hero */
 .hero{padding-top:calc(var(--hh) + clamp(36px,5vw,72px))}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,4vw,60px);align-items:center}
@@ -60,10 +60,10 @@ nav .btn{min-height:42px;padding:0 20px;color:#0b0907}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .note2{color:var(--mute);font-size:14px;margin-top:16px}
 .stats{display:flex;flex-wrap:wrap;gap:20px 44px;margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
-.stats b{display:block;font:600 34px "Playfair Display",serif;color:var(--gold);line-height:1}
+.stats b{display:block;font:600 34px Cinzel,Georgia,serif;color:var(--gold);line-height:1}
 .stats span{font-size:13px;color:var(--mute)}
 .heroimg{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -40px #000}
-.heroimg{position:relative;aspect-ratio:4/3;background:#1a110a}.heroimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}.heroimg img.on{opacity:1}.dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px}.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#ffffff55;cursor:pointer}.dots button[aria-current=true]{background:var(--gold);width:26px;border-radius:6px}
+.heroimg{position:relative;aspect-ratio:4/3;background:#0a1330}.heroimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}.heroimg img.on{opacity:1}.dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:8px}.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#ffffff55;cursor:pointer}.dots button[aria-current=true]{background:var(--gold);width:26px;border-radius:6px}
 /* trust */
 .trust{border-block:1px solid var(--line);background:var(--bg2);padding:22px max(4vw,16px)}
 .trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
@@ -75,15 +75,15 @@ nav .btn{min-height:42px;padding:0 20px;color:#0b0907}
 .card{background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color .25s,transform .25s}
 .card:hover{border-color:#c9a96e66;transform:translateY(-4px)}
 .card .vis{height:190px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:6px}.card .sq{height:var(--s);aspect-ratio:1;border-radius:4px;background:conic-gradient(var(--r) 25%,var(--w) 0 50%,var(--r) 0 75%,var(--w) 0) 0 0/25% 25%;box-shadow:0 24px 40px -22px var(--r)}
-.card .pr{font:600 30px "Playfair Display",serif;color:var(--gold);white-space:nowrap}
+.card .pr{font:600 30px Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap}
 .card p{color:var(--mute);font-size:15px}
 .card ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .card li{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-.card .btn{margin-top:auto}
+.card .pr{margin-top:auto}.card .btn{margin-top:4px}
 /* configurator */
 .config .wrap2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,3vw,40px);align-items:start;max-width:1200px;margin:0 auto}
 .stagebox{position:sticky;top:calc(var(--hh) + 16px)}
-.stage{position:relative;aspect-ratio:1/.92;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse 70% 55% at 50% 42%,#3a2a1e,#160f0a 70%,#0b0907);perspective:1300px;perspective-origin:50% 30%;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none}
+.stage{position:relative;aspect-ratio:1/.92;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(ellipse 70% 55% at 50% 42%,#263d73,#0f1d42 70%,#0A0A0A);perspective:1300px;perspective-origin:50% 30%;display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none}
 .stage:active{cursor:grabbing}
 .board{position:relative;width:var(--bw,60%);aspect-ratio:1;transform-style:preserve-3d;transform:translateY(6%) rotateX(57deg) rotateZ(var(--rz));transition:width .35s ease}
 .board>div{position:absolute;transform-style:preserve-3d}
@@ -108,41 +108,57 @@ nav .btn{min-height:42px;padding:0 20px;color:#0b0907}
 .pc svg{width:100%;height:100%;overflow:visible}
 .fA{fill:url(#gA)}.fB{fill:url(#gB)}.shd{fill:url(#gS);pointer-events:none}.fin-0 .pc svg{opacity:.94}
 .ghost{fill:#ffffff22;stroke:#ffffffc0;stroke-width:1.2;stroke-dasharray:3 2.4}
-.hint2{position:absolute;left:14px;bottom:12px;font-size:13px;color:#d8c8b8cc;pointer-events:none}
+.hint2{position:absolute;left:14px;bottom:12px;font-size:13px;color:#C0C8D8cc;pointer-events:none}
 .tag{position:absolute;right:14px;top:12px;font-size:13px;color:var(--ink);background:#0008;padding:6px 12px;border-radius:999px;pointer-events:none}
 .caption{margin-top:12px;font-size:15px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .cfg{background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.6vw,30px);display:grid;gap:22px}
 .lbl{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
 .val{font-weight:400;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{appearance:none;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:12px;min-height:44px;padding:8px 14px;font:500 15px Inter,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px;transition:border-color .2s}
+.chip{appearance:none;border:1.5px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:12px;min-height:44px;padding:8px 14px;font:500 15px Lato,Calibri,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px;transition:border-color .2s}
 .chip:hover{border-color:#c9a96e88}
 .chip[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
 .chip.c{padding:8px;width:44px;justify-content:center}
 .sw{width:24px;height:24px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #fff3}
 .chip small{color:var(--mute);font-weight:400}
 .hint{font-size:14px;color:var(--mute);margin-top:8px}
-textarea{width:100%;min-height:88px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:16px/1.4 Inter,sans-serif;background:var(--bg2);color:var(--ink);resize:vertical}
-textarea::placeholder{color:#7d7368}
+textarea{width:100%;min-height:88px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:16px/1.4 Lato,Calibri,sans-serif;background:var(--bg2);color:var(--ink);resize:vertical}
+textarea::placeholder{color:#8A95A8}
 .toggle{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:15px}
 .toggle input{width:20px;height:20px;accent-color:var(--gold)}
 .price{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:12px}
-.big{font:600 clamp(34px,4vw,44px)/1 "Playfair Display",serif;color:var(--gold);white-space:nowrap}
+.big{font:600 clamp(34px,4vw,44px)/1 Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap}
 .small{font-size:13px;color:var(--mute)}
 /* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gal.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card .ph{border-radius:12px;overflow:hidden;background:#1a110a}.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}.team{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:var(--bg2)}.team>b{display:block;margin-bottom:2px}.sub{display:block;font-size:13px;color:var(--mute);margin:12px 0 8px}.chip.none .sw{background:repeating-linear-gradient(45deg,#ffffff30 0 3px,transparent 3px 6px)!important}.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}.way{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:20px}.way p{color:var(--mute);font-size:15px;margin-top:6px}.way .pp{display:flex;gap:6px;margin-bottom:12px}.way .pp i{width:22px;height:34px;border-radius:11px 11px 6px 6px;box-shadow:inset -4px 0 6px #0006,inset 3px 0 5px #fff4}
-.gal button{all:unset;cursor:pointer;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:block;background:#1a110a}
+.stock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{background:var(--sf);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.sk .ph{position:relative;background:#0a1330}
+.sk .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.sk .rail::-webkit-scrollbar{display:none}
+.sk .rail button{all:unset;flex:0 0 100%;scroll-snap-align:start;cursor:zoom-in}
+.sk .rail img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sk .nd{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px;pointer-events:none}.sk .nd i{width:7px;height:7px;border-radius:50%;background:#ffffff66}.sk .nd i.on{background:#fff}
+.sk .st{position:absolute;top:12px;left:12px;font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;background:#25d366;color:#08210f}
+.sk .st.res{background:var(--gold);color:#0A0A0A}.sk .st.ven{background:#6b6258;color:#fff}
+.sk .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.sk .id{font-size:12px;color:var(--mute)}
+.sk dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:14px}.sk dt{color:var(--mute)}.sk dd{margin:0}
+.sk .pr{font:600 26px Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap;margin-top:auto;padding-top:6px}
+.sk .pr small{display:block;font:400 14px/1.5 Lato,Calibri,sans-serif;color:var(--mute);white-space:normal;margin-top:6px}
+.sk.sold{opacity:.55}
+.stockbar{display:flex;justify-content:center;gap:10px;margin:-20px 0 28px;flex-wrap:wrap}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gal.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card .ph{border-radius:12px;overflow:hidden;background:#0a1330}.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}.team{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:var(--bg2)}.team>b{display:block;margin-bottom:2px}.sub{display:block;font-size:13px;color:var(--mute);margin:12px 0 8px}.chip.none .sw{background:repeating-linear-gradient(45deg,#ffffff30 0 3px,transparent 3px 6px)!important}.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}.way{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:20px}.way p{color:var(--mute);font-size:15px;margin-top:6px}.way .pp{display:flex;gap:6px;margin-bottom:12px}.way .pp i{width:22px;height:34px;border-radius:11px 11px 6px 6px;box-shadow:inset -4px 0 6px #0006,inset 3px 0 5px #fff4}
+.gal button{all:unset;cursor:pointer;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:block;background:#0a1330}
 .gal img{width:100%;aspect-ratio:4/3;object-fit:contain;transition:transform .5s}
 .gal button:hover img{transform:scale(1.04)}
-.gal span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,#000c);font-family:"Playfair Display",serif;font-size:18px}
-.gal small{display:block;font:600 12px Inter,sans-serif;color:var(--gold);margin-bottom:2px}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,#000c);font-family:Cinzel,Georgia,serif;font-size:18px}
+.gal small{display:block;font:600 12px Lato,Calibri,sans-serif;color:var(--gold);margin-bottom:2px}
 .lb{position:fixed;inset:0;z-index:100;background:#000e;display:none;align-items:center;justify-content:center;padding:60px 16px 100px}
 .lb.on{display:flex}
 .lb img{max-height:100%;max-width:min(1100px,100%);width:auto;border-radius:12px}
 .lb .x,.lb .nv{position:absolute;background:#ffffff14;border:1px solid #ffffff30;color:#fff;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
 .lb .x{top:14px;right:14px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
 .lb .bar{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;padding:0 16px}
-.lb .cap{color:var(--ink);font-family:"Playfair Display",serif;font-size:18px}
+.lb .cap{color:var(--ink);font-family:Cinzel,Georgia,serif;font-size:18px}
 /* materials */
 .woods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .wood,.fin{background:var(--sf);border:1px solid var(--line);border-radius:16px;overflow:hidden}
@@ -157,7 +173,7 @@ textarea::placeholder{color:#7d7368}
 .tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;position:relative}
 .tl::before{content:"";position:absolute;top:32px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
 .st{text-align:center;position:relative}
-.st .num{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;margin:0 auto 16px;background:var(--bg2);font:600 20px "Playfair Display",serif;color:var(--gold)}
+.st .num{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;margin:0 auto 16px;background:var(--bg2);font:600 20px Cinzel,Georgia,serif;color:var(--gold)}
 .st h3{margin-bottom:8px}
 .st p{color:var(--mute);font-size:14px}
 /* about */
@@ -187,15 +203,15 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 .ft a:hover{color:var(--ink)}
 .ft h4{margin:0 0 14px;font-size:13px;color:var(--gold);font-weight:600}
 .ft ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.copy{max-width:1200px;margin:36px auto 0;padding-top:22px;border-top:1px solid var(--line);text-align:center;color:#7d7368;font-size:13px}
+.copy{max-width:1200px;margin:36px auto 0;padding-top:22px;border-top:1px solid var(--line);text-align:center;color:#8A95A8;font-size:13px}
 .fab{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px -8px #25d36688}
 .fab svg{width:30px;height:30px;fill:#fff}
 .fade{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .fade.in{opacity:1;transform:none}
 .sticky{display:none}
-@media(max-width:980px){nav{display:none;position:absolute;top:var(--hh);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0b0907f5;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 18px}nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line)}nav .btn{margin-top:12px;border-bottom:0}.menu{display:block}
-.hero .wrap,.config .wrap2,.about .wrap{grid-template-columns:minmax(0,1fr)}.stagebox{position:static}.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.cards,.gal,.gal.three{grid-template-columns:repeat(2,minmax(0,1fr))}.ways{grid-template-columns:minmax(0,1fr)}.woods{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:minmax(0,1fr);gap:22px}.tl::before{display:none}.st{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 16px;text-align:left}.st .num{margin:0;grid-row:span 2}.ft{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft>div:first-child{grid-column:1/-1}}
-@media(max-width:600px){.cards,.gal,.finishes,.trust .wrap{grid-template-columns:minmax(0,1fr)}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#0b0907f5;border-top:1px solid var(--line);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between}.sticky b{font:600 22px "Playfair Display",serif;color:var(--gold);white-space:nowrap}.sticky .btn{min-height:44px;padding:0 18px}body{padding-bottom:72px}.fab{bottom:88px}}
+@media(max-width:980px){nav{display:none;position:absolute;top:var(--hh);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0D1B3Ef5;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 18px}nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line)}nav .btn{margin-top:12px;border-bottom:0}.menu{display:block}
+.hero .wrap,.config .wrap2,.about .wrap{grid-template-columns:minmax(0,1fr)}.stagebox{position:static}.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.cards,.gal,.gal.three,.stock{grid-template-columns:repeat(2,minmax(0,1fr))}.ways{grid-template-columns:minmax(0,1fr)}.woods{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:minmax(0,1fr);gap:22px}.tl::before{display:none}.st{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 16px;text-align:left}.st .num{margin:0;grid-row:span 2}.ft{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft>div:first-child{grid-column:1/-1}}
+@media(max-width:600px){.stock,.cards,.gal,.finishes,.trust .wrap{grid-template-columns:minmax(0,1fr)}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#0D1B3Ef5;border-top:1px solid var(--line);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between}.sticky b{font:600 22px Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap}.sticky .btn{min-height:44px;padding:0 18px}body{padding-bottom:72px}.fab{bottom:88px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}.board{transition:none}}
 </style>
 </head>
@@ -205,7 +221,7 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 <header><div class="hd">
   <a class="logo" href="#inicio"><img src="img/logo.svg" alt="Logo NL" width="1000" height="727">NL Ajedrez</a>
   <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav id="nav"><a href="#medidas">Tableros</a><a href="#armalo">Armá el tuyo</a><a href="#galeria">Galería</a><a href="#piezas">Piezas</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a><a class="btn pri" href="#armalo">Pedir el tuyo</a></nav>
+  <nav id="nav"><a href="#stock">En stock</a><a href="#medidas">Tableros</a><a href="#armalo">Armá el tuyo</a><a href="#galeria">Galería</a><a href="#piezas">Piezas</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a><a class="btn pri" href="#armalo">Pedir el tuyo</a></nav>
 </div></header>
 
 <main>
@@ -215,25 +231,32 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
     <h1>Ajedrez de <span class="acc">madera y resina</span>, hecho a mano</h1>
     <p class="lead">Tableros colados, fresados y pulidos uno por uno. Vos elegís la madera y la resina; las piezas las hacemos <b>a juego con tu tablero</b>.</p>
     <div class="btns"><a class="btn pri" href="#armalo">Armá el tuyo</a><a class="btn out" href="#galeria">Ver tableros</a></div>
-    <p class="note2">Respondemos por WhatsApp · Cuotas con débito vía GOcuotas · Envíos a todo el país</p>
+    <p class="note2">Respondemos por WhatsApp · Pagá con GOcuotas · 10% de descuento por transferencia</p>
     <div class="stats"><div><b>3</b><span>Medidas de tablero</span></div><div><b>4</b><span>Maderas</span></div><div><b>32</b><span>Piezas de resina hechas a mano</span></div></div>
   </div>
-  <div class="heroimg" id="heroS"><img class="on" src="img/hero.jpg" alt="Tablero con resina roja traslúcida y piezas rojas y negras" width="1500" height="1125" fetchpriority="high"><img src="img/g7.jpg" alt="Tablero con resina azul y piezas azul y verde agua" width="1100" height="825"><img src="img/g5.jpg" alt="Tablero con resina negra y piezas blanco perlado y negras" width="1100" height="825"><img src="img/g2.jpg" alt="Tablero de pino con resina gris perlada" width="1100" height="825"><div class="dots" id="dots"></div></div>
+  <div class="heroimg" id="heroS"><img class="on" src="img/hero.jpg" alt="Tablero con resina roja traslúcida y piezas rojas y negras" width="1500" height="1125" fetchpriority="high"><img src="img/g7.jpg" alt="Tablero con resina azul y piezas azul y verde agua" width="1100" height="825"><img src="img/g5.jpg" alt="Tablero con resina negra y piezas blanco perlado y negras" width="1100" height="825"><img src="img/g2.jpg" alt="Tablero de petiribí con resina gris perlada" width="1100" height="825"><div class="dots" id="dots"></div></div>
 </div></section>
 
 <div class="trust"><div class="wrap">
   <div class="ti"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8L3.5 9.2l5.9-.9z"/></svg><span><b>Pieza única</b>Cada veteado y cada resina son irrepetibles</span></div>
-  <div class="ti"><svg viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg><span><b>Cuotas con GOcuotas</b>Pagalo en cuotas con tu tarjeta de débito</span></div>
+  <div class="ti"><svg viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg><span><b>Pagá con GOcuotas</b>O con transferencia, 10% de descuento</span></div>
   <div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.3 2.3 4.7-5"/></svg><span><b>Madera maciza y resina epoxi</b>Pulido a espejo, satinado al aceite</span></div>
-  <div class="ti"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span><b>Envío asegurado</b>A todo el país, en caja de madera</span></div>
+  <div class="ti"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span><b>A pedido en 15 días</b>Más el envío, asegurado a todo el país</span></div>
 </div></div>
 
-<section class="band" id="medidas"><div class="wrap">
+<section class="band" id="stock"><div class="wrap">
+  <div class="head fade"><span class="eyebrow">Entrega inmediata</span><h2>Tableros en stock</h2><div class="div"></div><p>Tableros terminados, listos para enviar sin esperar los 15 días de fabricación. Cada uno es único: cuando se vende, no hay otro igual.</p></div>
+  <div class="stockbar"><button type="button" class="chip" id="verVend" aria-pressed="false">Mostrar vendidos</button></div>
+  <div class="stock" id="stockG"></div>
+  <p class="small" id="stockMsg" style="text-align:center;margin-top:20px"></p>
+</div></section>
+
+<section class="band alt" id="medidas"><div class="wrap">
   <div class="head fade"><span class="eyebrow">Colección</span><h2>Elegí tu tablero</h2><div class="div"></div><p>Tres medidas con el mismo nivel de detalle. Las piezas son de 25 mm en todos los tamaños.</p></div>
   <div class="cards" id="cards"></div>
 </div></section>
 
-<section class="band alt config" id="armalo">
+<section class="band config" id="armalo">
   <div class="head fade"><span class="eyebrow">Configurador</span><h2>Armá el tuyo</h2><div class="div"></div><p>Elegí medida, madera y resina y miralo en 3D. Te escribimos por WhatsApp con todo ya cargado.</p></div>
   <div class="wrap2">
   <div class="stagebox">
@@ -263,26 +286,26 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
     </div>
     <label class="toggle"><input type="checkbox" id="led" checked> Ver con luz LED encendida</label>
     <div class="price">
-      <div><div class="small">Precio</div><div class="big" id="total"></div></div>
+      <div><div class="small">Precio con GOcuotas</div><div class="big" id="total"></div><div class="small" id="tr" style="margin-top:8px;font-size:15px"></div></div>
       <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener"><svg width="20" height="20" fill="currentColor"><use href="#wa"/></svg>Consultar por WhatsApp</a>
-      <p class="small">Se abre WhatsApp con tu configuración ya escrita. Podés pagarlo en cuotas con tarjeta de débito a través de GOcuotas.</p>
+      <p class="small"><b style="color:var(--ink)">Se hace a pedido: 15 días de fabricación + el tiempo de envío.</b> Se abre WhatsApp con tu configuración ya escrita.</p>
     </div>
   </form>
   </div>
 </section>
 
-<section class="band" id="galeria"><div class="wrap">
+<section class="band alt" id="galeria"><div class="wrap">
   <div class="head fade"><span class="eyebrow">Galería</span><h2>Tableros que ya salieron del taller</h2><div class="div"></div><p>Fotos reales. Tocá una para verla grande.</p></div>
   <div class="gal" id="gal"></div>
 </div></section>
 
-<section class="band alt" id="piezas"><div class="wrap">
+<section class="band" id="piezas"><div class="wrap">
   <div class="head fade"><span class="eyebrow">Piezas</span><h2>Piezas a tu gusto</h2><div class="div"></div><p>Las 32 piezas se cuelan a mano en resina. Pueden ser de un solo color o combinar dos, y siempre buscamos que los dos equipos se distingan a simple vista.</p></div>
   <div class="ways" id="ways"></div>
   <div class="gal three" id="galP"></div>
 </div></section>
 
-<section class="band" id="materiales"><div class="wrap">
+<section class="band alt" id="materiales"><div class="wrap">
   <div class="head fade"><span class="eyebrow">Materiales</span><h2>Cuatro maderas, tres acabados</h2><div class="div"></div><p>La madera queda satinada con aceite y cera; la resina, pulida a espejo.</p></div>
   <div class="woods" id="woods"></div>
   <div class="finishes" id="fins"></div>
@@ -313,10 +336,10 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 <section class="band faq" id="preguntas"><div class="wrap">
   <div class="head fade"><span class="eyebrow">Dudas frecuentes</span><h2>Preguntas frecuentes</h2><div class="div"></div><p>Si tu duda no está acá, escribinos por WhatsApp.</p></div>
   <details><summary>¿Cómo elijo el color de las piezas?</summary><p>Un equipo va del color de la resina de tu tablero, solo o combinado con un segundo color. El otro lo elegís vos, también de uno o dos colores; si no estás seguro, lo charlamos por WhatsApp. Siempre buscamos que los dos equipos se diferencien a simple vista.</p></details>
-  <details><summary>¿Cuánto tarda en estar listo?</summary><p>Cada tablero se hace a pedido. Te confirmamos la fecha de entrega al cerrar el pedido, según la cola de trabajo.</p></details>
+  <details><summary>¿Cuánto tarda en estar listo?</summary><p>Los tableros en stock salen enseguida, solo hay que sumar el envío. Los que se hacen a pedido tardan 15 días en estar listos, más el tiempo de envío: fabricamos todo desde cero, el colado de la resina, las 32 piezas, el pulido y la caja, y cada etapa necesita su tiempo.</p></details>
   <details><summary>¿Qué diferencia hay entre los acabados de resina?</summary><p>La traslúcida deja pasar la luz y se ve profunda. La perlada tiene un brillo tipo mica que cambia según el ángulo. La plena es un color sólido y parejo.</p></details>
   <details><summary>¿Hacen envíos?</summary><p>Sí, a todo el país, embalado y asegurado. En San Juan también podemos entregarlo en mano.</p></details>
-  <details><summary>¿Cómo pago?</summary><p>Podés pagar en cuotas con tarjeta de débito a través de GOcuotas, o coordinar otra forma de pago por WhatsApp al confirmar tu pedido.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Podés pagar con GOcuotas al precio de lista, o con transferencia con un 10% de descuento. Lo coordinamos por WhatsApp al confirmar tu pedido.</p></details>
   <details><summary>¿Cómo se cuida?</summary><p>Un paño seco para la resina y, cada tanto, una mano fina de cera para la madera. Evitá productos con solventes o ceras de auto.</p></details>
 </div></section>
 
@@ -351,12 +374,13 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 {
 const WA='5492645132604',WATXT='+54 9 264 513-2604';
 const waUrl=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
-const SIZES=[{n:'Chico',cm:28,p:750000,d:'Ideal para viaje o para regalar. Compacto, con el mismo detalle que los grandes.'},{n:'Mediano',cm:32,p:850000,d:'El equilibrio justo entre tamaño de juego y presencia en la mesa.'},{n:'Grande',cm:36,p:1000000,d:'El protagonista del living. Casillas amplias y canto imponente.'}];
+const DESC=0.10; /* descuento por transferencia */
+const SIZES=[{n:'Chico',cm:28,p:700000,d:'Ideal para viaje o para regalar. Compacto, con el mismo detalle que los grandes.'},{n:'Mediano',cm:32,p:775000,d:'El equilibrio justo entre tamaño de juego y presencia en la mesa.'},{n:'Grande',cm:36,p:850000,d:'El protagonista del living. Casillas amplias y canto imponente.'}];
 const WOODS=[{n:'Petiribí',c:'#b0683a',l:'#c47d4c',d:'Rojizo dorado, veta marcada'},{n:'Roble',c:'#b48a5c',l:'#c69d6e',d:'Castaño claro, veta recta'},{n:'Eucalipto',c:'#a46448',l:'#b8785a',d:'Rosado rojizo, veta suave'},{n:'Pino',c:'#cf8e3e',l:'#dfa456',d:'Anaranjado, con nudos y veta cálida'}];
 const FINS=[{n:'Traslúcida',d:'Deja pasar la luz y se ve profunda'},{n:'Perlada',d:'Brillo tipo mica que cambia con el ángulo'},{n:'Plena',d:'Color sólido y parejo'}];
 const RESINS=[{n:'Rojo',c:'#b3202e'},{n:'Bordó',c:'#6e1a2b'},{n:'Azul',c:'#1f4f9a'},{n:'Celeste',c:'#46b4e6'},{n:'Turquesa',c:'#13a3a0'},{n:'Verde esmeralda',c:'#11845b'},{n:'Verde agua',c:'#7fd1b0'},{n:'Ámbar',c:'#d98a1c'},{n:'Violeta',c:'#6a3fa8'},{n:'Gris',c:'#7d8086'},{n:'Negro',c:'#1c1d22'},{n:'Blanco',c:'#ebe8e2'}];
-const GAL=[['hero','Rojo traslúcido','Resina roja con piezas rojas y negras'],['g7','Azul y verde agua','Resina azul con piezas azul y verde agua'],['g5','Negro y blanco','Resina negra con piezas blanco perlado'],['g2','Gris perlado','Pino con resina gris perlada'],['b_azul2','Azul','Resina azul, vista de frente'],['b_negro_az','Negro azulado','Resina negra con piezas negras y celestes'],['b_rojo2','Rojo','Resina roja en perspectiva'],['b_negro_canto','Detalle','Canto de madera y resina negra']];
-const GALP=[['p_blanco1','Blanco perlado','Piezas blanco perlado'],['b_negro_bl','Negro traslúcido','Caballo y torre negros'],['g3','Gris perlado','Caballo y alfil gris perlado'],['g9','Gris perlado','Peones con brillo tipo mica'],['b_negro_az','Negro y celeste','Piezas negras con puntas celestes'],['g7','Azul y verde agua','Dos equipos, dos colores']];
+const GAL=[['hero','Rojo traslúcido','Resina roja con piezas rojas y negras'],['g7','Azul y verde agua','Resina azul con piezas azul y verde agua'],['g5','Negro y blanco','Resina negra con piezas blanco perlado'],['g2','Gris perlado','Petiribí con resina gris perlada'],['b_azul2','Azul','Resina azul, vista de frente'],['b_negro_az','Azul oscuro','Roble con resina azul oscuro'],['b_rojo2','Rojo','Resina roja en perspectiva'],['b_negro_canto','Detalle','Canto de madera y resina negra']];
+const GALP=[['p_blanco1','Blanco perlado','Piezas blanco perlado'],['b_negro_bl','Negro traslúcido','Caballo y torre negros'],['g3','Gris perlado','Caballo y alfil gris perlado'],['g9','Gris perlado','Peones con brillo tipo mica'],['b_negro_az','Negro a celeste','Piezas con degradé de negro a celeste'],['g7','Azul y verde agua','Dos equipos, dos colores']];
 const PCOL=[{n:'Rojo',c:'#b3202e'},{n:'Bordó',c:'#6e1a2b'},{n:'Azul',c:'#1f4f9a'},{n:'Celeste',c:'#46b4e6'},{n:'Turquesa',c:'#13a3a0'},{n:'Verde esmeralda',c:'#11845b'},{n:'Verde agua',c:'#7fd1b0'},{n:'Ámbar',c:'#d98a1c'},{n:'Dorado',c:'#c9a646'},{n:'Violeta',c:'#6a3fa8'},{n:'Gris perlado',c:'#9a9ca3'},{n:'Negro',c:'#1c1d22'},{n:'Blanco perlado',c:'#eeebe4'},{n:'Transparente',c:'#dde8ec'}];
 const OPT2=[{n:'Ninguno',c:null}].concat(PCOL),OPTB=[{n:'A definir',c:null}].concat(PCOL);
 const st={s:0,w:0,f:0,r:0,led:true,t1:0,t2a:13,t2b:0};
@@ -398,7 +422,7 @@ function render(){
   root.style.setProperty('--r',R.c);root.style.setProperty('--w',W.c);root.style.setProperty('--wl',W.l);
   board.className='board fin-'+st.f+(st.led?' led':'');
   $('tag').textContent=`${S.cm} × ${S.cm} cm`;
-  $('total').textContent=ars(S.p);$('stTotal').textContent=ars(S.p);
+  $('total').textContent=ars(S.p);$('tr').textContent='Con transferencia, 10% de descuento';$('stTotal').textContent=ars(S.p);
   $('capL').textContent=`${S.n} · ${S.cm}×${S.cm} cm · ${W.n}`;$('capR').textContent=`Resina ${R.n.toLowerCase()} ${F.n.toLowerCase()}`;
   const sw=o=>o.c?finBg(o.c,st.f):'transparent';
   chips($('t1C'),OPT2,'t1',o=>o.c?'':o.n,sw,'');
@@ -416,10 +440,10 @@ function render(){
 }
 function updateWa(){
   const S=SIZES[st.s],W=WOODS[st.w],F=FINS[st.f],R=RESINS[st.r],pref=$('rival').value.trim();
-  const msg=`Hola! Quiero consultar por un ajedrez NL:\n• Medida: ${S.n} ${S.cm}×${S.cm} cm\n• Madera: ${W.n}\n• Resina: ${R.n}, ${F.n.toLowerCase()}\n• Equipo 1: ${R.n.toLowerCase()}${st.t1?' combinado con '+OPT2[st.t1].n.toLowerCase():''}\n• Equipo 2: ${OPTB[st.t2a].c?OPTB[st.t2a].n.toLowerCase()+(st.t2b?' combinado con '+OPT2[st.t2b].n.toLowerCase():''):'a definir'}${pref?`\n• Comentario: ${pref}`:''}\n• Precio web: ${ars(S.p)}`;
+  const msg=`Hola! Quiero consultar por un ajedrez NL:\n• Medida: ${S.n} ${S.cm}×${S.cm} cm\n• Madera: ${W.n}\n• Resina: ${R.n}, ${F.n.toLowerCase()}\n• Equipo 1: ${R.n.toLowerCase()}${st.t1?' combinado con '+OPT2[st.t1].n.toLowerCase():''}\n• Equipo 2: ${OPTB[st.t2a].c?OPTB[st.t2a].n.toLowerCase()+(st.t2b?' combinado con '+OPT2[st.t2b].n.toLowerCase():''):'a definir'}${pref?`\n• Comentario: ${pref}`:''}\n• Precio web: ${ars(S.p)} con GOcuotas (con transferencia, 10% de descuento)\n• Demora: 15 días de fabricación + envío`;
   $('wa').href=$('wa2').href=waUrl(msg);
 }
-$('cards').innerHTML=SIZES.map((o,i)=>`<article class="card fade"><div class="ph"><img src="img/${['g7','g5','hero'][i]}.jpg" alt="Tablero de ejemplo" width="1100" height="825"></div><h3>${o.n} · ${o.cm} × ${o.cm} cm</h3><p>${o.d}</p><ul><li>${o.cm} cm de lado</li><li>32 piezas de 25 mm</li><li>Caja de madera</li></ul><div class="pr">${ars(o.p)}</div><a class="btn out" href="#armalo" data-s="${i}">Armar este tablero</a></article>`).join('');
+$('cards').innerHTML=SIZES.map((o,i)=>`<article class="card fade"><div class="ph"><img src="img/${['g7','g5','hero'][i]}.jpg" alt="Tablero de ejemplo" width="1100" height="825"></div><h3>${o.n} · ${o.cm} × ${o.cm} cm</h3><p>${o.d}</p><ul><li>${o.cm} cm de lado</li><li>32 piezas de 25 mm</li><li>Caja de madera</li></ul><div class="pr">${ars(o.p)}<small style="display:block;font:400 14px/1.5 Lato,Calibri,sans-serif;color:var(--mute);white-space:normal;margin-top:6px">Con GOcuotas<br>Con transferencia, 10% de descuento</small></div><a class="btn out" href="#armalo" data-s="${i}">Armar este tablero</a></article>`).join('');
 $('cards').addEventListener('click',e=>{const a=e.target.closest('[data-s]');if(!a)return;st.s=+a.dataset.s;render();});
 $('cfg').addEventListener('click',e=>{const t=e.target.closest('.chip');if(!t)return;const k=t.dataset.k,was=OPTB[st.t2a].c;st[k]=+t.dataset.i;if(k==='t2a'&&!OPTB[st.t2a].c)st.t2b=0;render();if(k==='t2a'&&!!was!==!!OPTB[st.t2a].c)buildBoard();});
 $('led').addEventListener('change',e=>{st.led=e.target.checked;render();});
@@ -431,6 +455,24 @@ addEventListener('pointerup',()=>{drag=null;});addEventListener('pointercancel',
 const ro=new ResizeObserver(sizeBoard);ro.observe(stg);
 /* galería + visor */
 const galHTML=L=>L.map(([f,t,c],i)=>`<button type="button" data-i="${i}" aria-label="Ver ${c}"><img src="img/${f}.jpg" alt="${c}" width="1100" height="825"><span><small>${t}</small>${c}</span></button>`).join('');
+/* stock: se carga de stock.json */
+let STOCK=[],verV=false;
+const EST={disponible:['Disponible',''],reservado:['Reservado','res'],vendido:['Vendido','ven']};
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderStock(){
+  const L=STOCK.filter(t=>verV||t.estado!=='vendido');
+  $('stockG').innerHTML=L.map(t=>{const e=EST[t.estado]||EST.disponible;const f=(t.fotos||[]);
+    return `<article class="sk${t.estado==='vendido'?' sold':''}" data-id="${esc(t.id)}"><div class="ph"><div class="rail">${f.map((p,i)=>`<button type="button" data-f="${i}" aria-label="Ver foto ${i+1} de ${esc(t.nombre)}"><img src="img/${esc(p)}.jpg" alt="${esc(t.nombre)}, foto ${i+1}" width="1100" height="825"></button>`).join('')}</div>${f.length>1?`<div class="nd">${f.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}<span class="st ${e[1]}">${e[0]}</span></div>
+    <div class="bd"><span class="id">Código ${esc(t.id)}</span><h3>${esc(t.nombre)}</h3><dl><dt>Medida</dt><dd>${/confirmar/i.test(t.medida||"")||!t.medida?"Consultar":esc(t.medida)}</dd><dt>Madera</dt><dd>${esc(t.madera)}</dd><dt>Resina</dt><dd>${esc(t.resina)}</dd><dt>Piezas</dt><dd>${esc(t.piezas)}</dd></dl>${t.detalle?`<p class="small">${esc(t.detalle)}</p>`:''}
+    <div class="pr">${t.precio?'$'+Number(t.precio).toLocaleString('es-AR'):'Consultar precio'}<small>${t.precio?'Con GOcuotas<br>Con transferencia, 10% de descuento':'Pagá con GOcuotas<br>Con transferencia, 10% de descuento'}</small></div>
+    ${t.estado==='vendido'?'':`<a class="btn wa" href="${waUrl(`Hola! Me interesa el tablero en stock "${t.nombre}" (código ${t.id}). ¿Sigue disponible?`)}" target="_blank" rel="noopener">${t.estado==='reservado'?'Avisarme si se libera':'Lo quiero'}</a>`}</div></article>`}).join('');
+  const n=STOCK.filter(t=>t.estado==='disponible').length;
+  $('stockMsg').textContent=n?`${n} ${n===1?'tablero disponible':'tableros disponibles'} para entrega inmediata.`:'Por ahora no hay tableros en stock. ¡Armá el tuyo a pedido!';
+  document.querySelectorAll('.sk .rail').forEach(r=>r.addEventListener('scroll',()=>{const i=Math.round(r.scrollLeft/r.clientWidth);r.parentNode.querySelectorAll('.nd i').forEach((d,k)=>d.classList.toggle('on',k===i));},{passive:true}));
+}
+$('stockG').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const t=STOCK.find(x=>x.id===b.closest('.sk').dataset.id);LIST=t.fotos.map(p=>[p,t.nombre,`${t.nombre} · código ${t.id}`]);show(+b.dataset.f);lb.classList.add('on');$('lbX').focus();});
+$('verVend').onclick=()=>{verV=!verV;$('verVend').setAttribute('aria-pressed',verV);$('verVend').textContent=verV?'Ocultar vendidos':'Mostrar vendidos';renderStock();};
+fetch('stock.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{STOCK=d;renderStock();}).catch(()=>{$('stockMsg').textContent='No se pudo cargar el stock. Consultanos por WhatsApp.';});
 $('gal').innerHTML=galHTML(GAL);$('galP').innerHTML=galHTML(GALP);
 let li=0,LIST=GAL;const lb=$('lb');
 const show=i=>{li=(i+LIST.length)%LIST.length;const [f,t,c]=LIST[li];$('lbI').src=`img/${f}.jpg`;$('lbI').alt=c;$('lbC').textContent=c;$('lbW').href=waUrl(`Hola! Vi en la web: "${c}" y quiero uno así.`);};

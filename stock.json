@@ -1,0 +1,7 @@
+[
+  {"id": "T01", "nombre": "Rojo traslúcido", "estado": "disponible", "medida": "a confirmar", "madera": "Eucalipto", "resina": "Roja traslúcida", "piezas": "Rojas traslúcidas y negras con puntas transparentes", "precio": 0, "detalle": "", "fotos": ["hero", "b_rojo2"]},
+  {"id": "T02", "nombre": "Gris perlado", "estado": "disponible", "medida": "a confirmar", "madera": "Petiribí", "resina": "Gris perlada", "piezas": "Gris perlado y transparentes", "precio": 0, "detalle": "", "fotos": ["g2", "g3", "g9"]},
+  {"id": "T03", "nombre": "Azul y verde agua", "estado": "disponible", "medida": "a confirmar", "madera": "Eucalipto", "resina": "Azul perlada", "piezas": "Azules y verde agua", "precio": 0, "detalle": "", "fotos": ["g7", "b_azul2"]},
+  {"id": "T04", "nombre": "Negro y blanco perlado", "estado": "disponible", "medida": "a confirmar", "madera": "Pino", "resina": "Negra plena", "piezas": "Blanco perlado y negras traslúcidas", "precio": 0, "detalle": "", "fotos": ["g5", "p_blanco1", "b_negro_bl"]},
+  {"id": "T05", "nombre": "Azul oscuro", "estado": "disponible", "medida": "a confirmar", "madera": "Roble", "resina": "Azul oscuro", "piezas": "Negras y azules con degradé a celeste", "precio": 0, "detalle": "", "fotos": ["b_negro_az", "b_negro_canto"]}
+]
