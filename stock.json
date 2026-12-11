@@ -1,7 +1,9 @@
 [
-  {"id": "T01", "nombre": "Rojo traslúcido", "estado": "disponible", "medida": "a confirmar", "madera": "Eucalipto", "resina": "Roja traslúcida", "piezas": "Rojas traslúcidas y negras con puntas transparentes", "precio": 0, "detalle": "", "fotos": ["hero", "b_rojo2"]},
-  {"id": "T02", "nombre": "Gris perlado", "estado": "disponible", "medida": "a confirmar", "madera": "Petiribí", "resina": "Gris perlada", "piezas": "Gris perlado y transparentes", "precio": 0, "detalle": "", "fotos": ["g2", "g3", "g9"]},
-  {"id": "T03", "nombre": "Azul y verde agua", "estado": "disponible", "medida": "a confirmar", "madera": "Eucalipto", "resina": "Azul perlada", "piezas": "Azules y verde agua", "precio": 0, "detalle": "", "fotos": ["g7", "b_azul2"]},
-  {"id": "T04", "nombre": "Negro y blanco perlado", "estado": "disponible", "medida": "a confirmar", "madera": "Pino", "resina": "Negra plena", "piezas": "Blanco perlado y negras traslúcidas", "precio": 0, "detalle": "", "fotos": ["g5", "p_blanco1", "b_negro_bl"]},
-  {"id": "T05", "nombre": "Azul oscuro", "estado": "disponible", "medida": "a confirmar", "madera": "Roble", "resina": "Azul oscuro", "piezas": "Negras y azules con degradé a celeste", "precio": 0, "detalle": "", "fotos": ["b_negro_az", "b_negro_canto"]}
+  {"id": "T01", "nombre": "Azul perlado", "estado": "disponible", "medida": "34 × 34 cm", "madera": "Roble", "resina": "Azul perlada", "piezas": "Negras con degradé a celeste traslúcido y negras", "precio": 850000, "detalle": "", "fotos": ["s10", "s46", "s44"]},
+  {"id": "T02", "nombre": "Gris perlado", "estado": "disponible", "medida": "34 × 34 cm", "madera": "Petiribí", "resina": "Gris perlada", "piezas": "Gris perlado y transparentes", "precio": 850000, "detalle": "", "fotos": ["s50", "s36"]},
+  {"id": "T03", "nombre": "Verde", "estado": "disponible", "medida": "28 × 28 cm", "madera": "Pino", "resina": "Verde", "piezas": "Verde agua y verde traslúcido", "precio": 700000, "detalle": "", "fotos": ["s34", "s0"]},
+  {"id": "T04", "nombre": "Negro y blanco perlado", "estado": "disponible", "medida": "28 × 28 cm", "madera": "Pino", "resina": "Negra", "piezas": "Blanco perlado y negras", "precio": 700000, "detalle": "", "fotos": ["s14", "s15"]},
+  {"id": "T05", "nombre": "Ámbar", "estado": "disponible", "medida": "28 × 28 cm", "madera": "Eucalipto quemado", "resina": "Ámbar", "piezas": "Ámbar con base oscura y verde oliva", "precio": 700000, "detalle": "", "fotos": ["s17", "s16", "s18"]},
+  {"id": "T06", "nombre": "Azul y verde agua", "estado": "disponible", "medida": "28 × 28 cm", "madera": "Eucalipto", "resina": "Azul", "piezas": "Azules y verde agua", "precio": 700000, "detalle": "", "fotos": ["s27", "s2", "s28"]},
+  {"id": "T07", "nombre": "Rojo", "estado": "disponible", "medida": "28 × 28 cm", "madera": "Eucalipto", "resina": "Roja traslúcida", "piezas": "Bordó traslúcido y negras con punta transparente", "precio": 700000, "detalle": "", "fotos": ["s33", "s5", "s23"]}
 ]

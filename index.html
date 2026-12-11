@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NL Ajedrez Artesanal</title>
+<title>NL Piezas de Resina · Ajedrez artesanal de madera y resina</title>
 <meta name="description" content="Ajedrez artesanal de madera y resina epoxi, hecho a mano en San Juan, Argentina. Tableros de 28, 32 y 36 cm con piezas de resina a juego. Armá el tuyo y consultalo por WhatsApp.">
 <meta name="theme-color" content="#0A0A0A">
-<meta property="og:title" content="NL Ajedrez Artesanal">
+<meta property="og:title" content="NL Piezas de Resina · Ajedrez artesanal">
 <meta property="og:description" content="Tableros de madera y resina hechos a mano en San Juan, Argentina.">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="icon" href="img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"NL Ajedrez","description":"Ajedrez artesanal de madera y resina epoxi hecho a mano","address":{"@type":"PostalAddress","addressRegion":"San Juan","addressCountry":"AR"},"image":"img/hero.jpg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"NL Piezas de Resina","description":"Ajedrez artesanal de madera y resina epoxi hecho a mano","address":{"@type":"PostalAddress","addressRegion":"San Juan","addressCountry":"AR"},"image":"img/hero.jpg"}</script>
 <style>
 /* VOICE occasion, premium and dark, in the style of the reference site the user chose
    IDEA a jeweller's display case at night: boards lit on black, brass details
@@ -108,7 +108,7 @@ nav .btn{min-height:42px;padding:0 20px;color:#0A0A0A}
 .pc svg{width:100%;height:100%;overflow:visible}
 .fA{fill:url(#gA)}.fB{fill:url(#gB)}.shd{fill:url(#gS);pointer-events:none}.fin-0 .pc svg{opacity:.94}
 .ghost{fill:#ffffff22;stroke:#ffffffc0;stroke-width:1.2;stroke-dasharray:3 2.4}
-.hint2{position:absolute;left:14px;bottom:12px;font-size:13px;color:#C0C8D8cc;pointer-events:none}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}.stage.gl #board{display:none}.stage.gl.drag{cursor:grabbing}.hint2{position:absolute;left:14px;bottom:12px;font-size:13px;color:#C0C8D8cc;pointer-events:none}
 .tag{position:absolute;right:14px;top:12px;font-size:13px;color:var(--ink);background:#0008;padding:6px 12px;border-radius:999px;pointer-events:none}
 .caption{margin-top:12px;font-size:15px;color:var(--mute);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .cfg{background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.6vw,30px);display:grid;gap:22px}
@@ -126,7 +126,7 @@ textarea{width:100%;min-height:88px;border:1.5px solid var(--line);border-radius
 textarea::placeholder{color:#8A95A8}
 .toggle{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:15px}
 .toggle input{width:20px;height:20px;accent-color:var(--gold)}
-.price{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:12px}
+.price{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:12px}.sum b{font:600 15px Cinzel,Georgia,serif;letter-spacing:.04em;color:var(--silver)}.sum dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:8px 0 0;font-size:15px}.sum dt{color:var(--mute)}.sum dd{margin:0}
 .big{font:600 clamp(34px,4vw,44px)/1 Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap}
 .small{font-size:13px;color:var(--mute)}
 /* gallery */
@@ -145,7 +145,7 @@ textarea::placeholder{color:#8A95A8}
 .sk .pr{font:600 26px Cinzel,Georgia,serif;color:var(--gold);white-space:nowrap;margin-top:auto;padding-top:6px}
 .sk .pr small{display:block;font:400 14px/1.5 Lato,Calibri,sans-serif;color:var(--mute);white-space:normal;margin-top:6px}
 .sk.sold{opacity:.55}
-.stockbar{display:flex;justify-content:center;gap:10px;margin:-20px 0 28px;flex-wrap:wrap}
+.stockbar[hidden]{display:none}.stockbar{display:flex;justify-content:center;gap:10px;margin:-20px 0 28px;flex-wrap:wrap}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gal.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card .ph{border-radius:12px;overflow:hidden;background:#0a1330}.card .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}.team{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:var(--bg2)}.team>b{display:block;margin-bottom:2px}.sub{display:block;font-size:13px;color:var(--mute);margin:12px 0 8px}.chip.none .sw{background:repeating-linear-gradient(45deg,#ffffff30 0 3px,transparent 3px 6px)!important}.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}.way{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:20px}.way p{color:var(--mute);font-size:15px;margin-top:6px}.way .pp{display:flex;gap:6px;margin-bottom:12px}.way .pp i{width:22px;height:34px;border-radius:11px 11px 6px 6px;box-shadow:inset -4px 0 6px #0006,inset 3px 0 5px #fff4}
 .gal button{all:unset;cursor:pointer;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:block;background:#0a1330}
 .gal img{width:100%;aspect-ratio:4/3;object-fit:contain;transition:transform .5s}
@@ -219,9 +219,9 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gA" x1=".35" x2=".65" y1="0" y2="1"><stop offset="0"/><stop offset=".18"/><stop offset=".82"/><stop offset="1"/></linearGradient><linearGradient id="gB" x1=".35" x2=".65" y1="0" y2="1"><stop offset="0"/><stop offset=".18"/><stop offset=".82"/><stop offset="1"/></linearGradient><linearGradient id="gS" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset=".3" stop-color="#000" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".42"/><stop offset=".62" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol></defs></svg>
 
 <header><div class="hd">
-  <a class="logo" href="#inicio"><img src="img/logo.svg" alt="Logo NL" width="1000" height="727">NL Ajedrez</a>
+  <a class="logo" href="#inicio"><img src="img/logo.svg" alt="Logo NL" width="1000" height="727">NL Piezas de Resina</a>
   <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav id="nav"><a href="#stock">En stock</a><a href="#medidas">Tableros</a><a href="#armalo">Armá el tuyo</a><a href="#galeria">Galería</a><a href="#piezas">Piezas</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a><a class="btn pri" href="#armalo">Pedir el tuyo</a></nav>
+  <nav id="nav"><a href="#stock">En stock</a><a href="#armalo">Armá el tuyo</a><a href="#galeria">Galería</a><a href="#piezas">Piezas</a><a href="#proceso">Proceso</a><a href="#preguntas">Preguntas</a><a class="btn pri" href="#armalo">Pedir el tuyo</a></nav>
 </div></header>
 
 <main>
@@ -234,7 +234,7 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
     <p class="note2">Respondemos por WhatsApp · Pagá con GOcuotas · 10% de descuento por transferencia</p>
     <div class="stats"><div><b>3</b><span>Medidas de tablero</span></div><div><b>4</b><span>Maderas</span></div><div><b>32</b><span>Piezas de resina hechas a mano</span></div></div>
   </div>
-  <div class="heroimg" id="heroS"><img class="on" src="img/hero.jpg" alt="Tablero con resina roja traslúcida y piezas rojas y negras" width="1500" height="1125" fetchpriority="high"><img src="img/g7.jpg" alt="Tablero con resina azul y piezas azul y verde agua" width="1100" height="825"><img src="img/g5.jpg" alt="Tablero con resina negra y piezas blanco perlado y negras" width="1100" height="825"><img src="img/g2.jpg" alt="Tablero de petiribí con resina gris perlada" width="1100" height="825"><div class="dots" id="dots"></div></div>
+  <div class="heroimg" id="heroS"><img class="on" src="img/h1.jpg" alt="Tablero rojo de eucalipto con LED" width="1400" height="1050" fetchpriority="high"><img src="img/h2.jpg" alt="Tablero azul perlado de roble" width="1400" height="1050" loading="lazy"><img src="img/h3.jpg" alt="Tablero verde de pino con LED" width="1400" height="1050" loading="lazy"><img src="img/h4.jpg" alt="Tablero ámbar de eucalipto quemado" width="1400" height="1050" loading="lazy"><img src="img/h5.jpg" alt="Tablero azul perlado de roble con LED" width="1400" height="1050" loading="lazy"><img src="img/h6.jpg" alt="Tablero azul de eucalipto con piezas azul y verde agua" width="1400" height="1050" loading="lazy"><img src="img/h7.jpg" alt="Tablero gris perlado de petiribí con LED" width="1400" height="1050" loading="lazy"><img src="img/h8.jpg" alt="Tablero verde de pino" width="1400" height="1050" loading="lazy"><img src="img/h9.jpg" alt="Tablero azul de eucalipto con LED" width="1400" height="1050" loading="lazy"><img src="img/h10.jpg" alt="Tablero rojo de eucalipto" width="1400" height="1050" loading="lazy"><img src="img/h11.jpg" alt="Tablero negro de pino con LED" width="1400" height="1050" loading="lazy"><img src="img/h12.jpg" alt="Tablero gris perlado de petiribí" width="1400" height="1050" loading="lazy"><img src="img/h13.jpg" alt="Tablero negro de pino con piezas blanco perlado" width="1400" height="1050" loading="lazy"><div class="dots" id="dots"></div></div>
 </div></section>
 
 <div class="trust"><div class="wrap">
@@ -245,15 +245,10 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 </div></div>
 
 <section class="band" id="stock"><div class="wrap">
-  <div class="head fade"><span class="eyebrow">Entrega inmediata</span><h2>Tableros en stock</h2><div class="div"></div><p>Tableros terminados, listos para enviar sin esperar los 15 días de fabricación. Cada uno es único: cuando se vende, no hay otro igual.</p></div>
-  <div class="stockbar"><button type="button" class="chip" id="verVend" aria-pressed="false">Mostrar vendidos</button></div>
+  <div class="head fade"><span class="eyebrow">Entrega inmediata</span><h2>Tableros en stock</h2><div class="div"></div><p>Tableros terminados, listos para enviar sin esperar los 15 días de fabricación. Cada juego es único: cuando tenés el tuyo, no hay otro igual.</p></div>
+  <div class="stockbar" id="stockBar" hidden><button type="button" class="chip" id="verVend" aria-pressed="false">Mostrar vendidos</button></div>
   <div class="stock" id="stockG"></div>
   <p class="small" id="stockMsg" style="text-align:center;margin-top:20px"></p>
-</div></section>
-
-<section class="band alt" id="medidas"><div class="wrap">
-  <div class="head fade"><span class="eyebrow">Colección</span><h2>Elegí tu tablero</h2><div class="div"></div><p>Tres medidas de tablero con el mismo nivel de detalle.</p></div>
-  <div class="cards" id="cards"></div>
 </div></section>
 
 <section class="band config" id="armalo">
@@ -286,6 +281,7 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
     </div>
     <label class="toggle"><input type="checkbox" id="led" checked> Ver con luz LED encendida</label>
     <div class="price">
+      <div class="sum"><b>Tu tablero</b><dl id="resumen"></dl></div>
       <div><div class="small">Precio con GOcuotas</div><div class="big" id="total"></div><div class="small" id="tr" style="margin-top:8px;font-size:15px"></div></div>
       <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener"><svg width="20" height="20" fill="currentColor"><use href="#wa"/></svg>Consultar por WhatsApp</a>
       <p class="small"><b style="color:var(--ink)">Se hace a pedido: 15 días de fabricación + el tiempo de envío.</b> Se abre WhatsApp con tu configuración ya escrita.</p>
@@ -325,12 +321,12 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 <section class="band alt about" id="nosotros"><div class="wrap">
   <div class="fade">
     <span class="eyebrow">Quiénes somos</span>
-    <h2>Un taller chico, <span class="acc">obsesivo con el detalle</span></h2>
+    <h2>UN TALLER CHICO, OBSESIVO CON EL DETALLE</h2>
     <p>Hacemos cada tablero a mano en San Juan, combinando maderas nobles con resina epoxi. Las piezas también las colamos nosotros, en resina, para que el juego completo salga a tono.</p>
     <p>Un equipo va siempre del color de tu tablero y el otro lo elegimos <b>juntos por WhatsApp</b>, para que se distingan a simple vista.</p>
     <ul class="checks"><li><i>✓</i>Atención personalizada de principio a fin</li><li><i>✓</i>Piezas de resina hechas a mano, a juego</li><li><i>✓</i>Resina pulida a espejo y madera satinada</li><li><i>✓</i>Bases de paño para no rayar el tablero</li><li><i>✓</i>Caja de madera con interior en gamuza</li></ul>
   </div>
-  <img src="img/p_blanco1.jpg" alt="Piezas de resina blanco perlado sobre tablero de resina negra" width="1100" height="825">
+  <img src="img/s15.jpg" alt="Piezas de resina blanco perlado sobre tablero de pino con resina negra" width="1050" height="787">
 </div></section>
 
 <section class="band faq" id="preguntas"><div class="wrap">
@@ -353,10 +349,10 @@ footer{border-top:1px solid var(--line);padding:56px max(4vw,16px) 28px}
 <footer>
   <div class="ft">
     <div><img src="img/logo.svg" alt="Logo NL" width="1000" height="727"><p>Ajedrez artesanal de madera y resina, hecho a mano en San Juan, Argentina.</p></div>
-    <div><h4>Tableros</h4><ul><li><a href="#medidas">Chico · 28 cm</a></li><li><a href="#medidas">Mediano · 32 cm</a></li><li><a href="#medidas">Grande · 36 cm</a></li><li><a href="#armalo">Armá el tuyo</a></li></ul></div>
+    <div><h4>Tableros</h4><ul><li><a href="#armalo">Chico · 28 cm</a></li><li><a href="#armalo">Mediano · 32 cm</a></li><li><a href="#armalo">Grande · 36 cm</a></li><li><a href="#armalo">Armá el tuyo</a></li></ul></div>
     <div><h4>Contacto</h4><ul><li><a id="waF" href="#" target="_blank" rel="noopener">WhatsApp <span id="waTxt"></span></a></li><li><a href="https://instagram.com/nl.ajedrez" target="_blank" rel="noopener">Instagram @nl.ajedrez</a></li><li><span style="color:var(--mute)">San Juan, Argentina</span></li></ul></div>
   </div>
-  <div class="copy">© 2026 NL Ajedrez. Todos los derechos reservados.</div>
+  <div class="copy">© 2026 NL Piezas de Resina. Todos los derechos reservados.</div>
 </footer>
 
 <a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg><use href="#wa"/></svg></a>
@@ -379,8 +375,8 @@ const SIZES=[{n:'Chico',cm:28,p:700000,d:'Ideal para viaje o para regalar. Compa
 const WOODS=[{n:'Petiribí',c:'#94603c',l:'#ad7a50',d:'Castaño dorado, veta marcada'},{n:'Roble',c:'#a07a5e',l:'#b99274',d:'Castaño claro grisáceo, veta recta'},{n:'Eucalipto',c:'#b36d4c',l:'#c9845f',d:'Rosado rojizo, veta suave'},{n:'Pino',c:'#cc9c66',l:'#dfb67f',d:'Claro y amarillento, con nudos'}];
 const FINS=[{n:'Traslúcida',d:'Deja pasar la luz y se ve profunda'},{n:'Perlada',d:'Brillo tipo mica que cambia con el ángulo'},{n:'Plena',d:'Color sólido y parejo'}];
 const RESINS=[{n:'Rojo',c:'#b3202e'},{n:'Bordó',c:'#6e1a2b'},{n:'Azul',c:'#1f4f9a'},{n:'Celeste',c:'#46b4e6'},{n:'Turquesa',c:'#13a3a0'},{n:'Verde esmeralda',c:'#11845b'},{n:'Verde agua',c:'#7fd1b0'},{n:'Ámbar',c:'#d98a1c'},{n:'Violeta',c:'#6a3fa8'},{n:'Gris',c:'#7d8086'},{n:'Negro',c:'#1c1d22'},{n:'Blanco',c:'#ebe8e2'}];
-const GAL=[['hero','Rojo traslúcido','Resina roja con piezas rojas y negras'],['g7','Azul y verde agua','Resina azul con piezas azul y verde agua'],['g5','Negro y blanco','Resina negra con piezas blanco perlado'],['g2','Gris perlado','Petiribí con resina gris perlada'],['b_azul2','Azul','Resina azul, vista de frente'],['b_negro_az','Azul oscuro','Roble con resina azul oscuro'],['b_rojo2','Rojo','Resina roja en perspectiva'],['b_negro_canto','Detalle','Canto de madera y resina negra']];
-const GALP=[['p_blanco1','Blanco perlado','Piezas blanco perlado'],['b_negro_bl','Negro traslúcido','Caballo y torre negros'],['g3','Gris perlado','Caballo y alfil gris perlado'],['g9','Gris perlado','Peones con brillo tipo mica'],['b_negro_az','Negro a celeste','Piezas con degradé de negro a celeste'],['g7','Azul y verde agua','Dos equipos, dos colores']];
+const GAL=[['s5','Rojo','Eucalipto con resina roja y LED'],['s0','Verde','Pino con resina verde y LED'],['s10','Azul perlado','Roble · tablero grande'],['s17','Ámbar','Eucalipto quemado con resina ámbar'],['s2','Azul','Eucalipto con resina azul y LED'],['s14','Negro y blanco','Pino con resina negra y LED'],['s50','Gris perlado','Petiribí · tablero grande'],['s34','Verde','Pino, vista de frente']];
+const GALP=[['s44','Negro a celeste','Dama y rey con degradé'],['s28','Azul','Piezas azules plenas'],['s18','Ámbar','Torre y caballo ámbar con base oscura'],['s15','Blanco perlado','Piezas con brillo tipo mica'],['s23','Negro y transparente','Rey y dama con punta cristal'],['s36','Gris perlado','Piezas gris perlado sobre petiribí']];
 const PCOL=[{n:'Rojo',c:'#b3202e'},{n:'Bordó',c:'#6e1a2b'},{n:'Azul',c:'#1f4f9a'},{n:'Celeste',c:'#46b4e6'},{n:'Turquesa',c:'#13a3a0'},{n:'Verde esmeralda',c:'#11845b'},{n:'Verde agua',c:'#7fd1b0'},{n:'Ámbar',c:'#d98a1c'},{n:'Dorado',c:'#c9a646'},{n:'Violeta',c:'#6a3fa8'},{n:'Gris perlado',c:'#9a9ca3'},{n:'Negro',c:'#1c1d22'},{n:'Blanco perlado',c:'#eeebe4'},{n:'Transparente',c:'#dde8ec'}];
 const OPT2=[{n:'Ninguno',c:null}].concat(PCOL),OPTB=[{n:'A definir',c:null}].concat(PCOL);
 const st={s:0,w:0,f:0,r:0,led:true,t1:0,t2a:13,t2b:0};
@@ -422,7 +418,7 @@ function render(){
   root.style.setProperty('--r',R.c);root.style.setProperty('--w',W.c);root.style.setProperty('--wl',W.l);
   board.className='board fin-'+st.f+(st.led?' led':'');
   $('tag').textContent=`${S.cm} × ${S.cm} cm`;
-  $('total').textContent=ars(S.p);$('tr').textContent='Con transferencia, 10% de descuento';$('stTotal').textContent=ars(S.p);
+  $('total').textContent=ars(S.p);$('resumen').innerHTML=[['Medida',S.n+' · '+S.cm+' × '+S.cm+' cm'],['Madera',W.n],['Resina',R.n+', '+F.n.toLowerCase()],['Equipo 1',R.n+(st.t1?' y '+OPT2[st.t1].n.toLowerCase():'')],['Equipo 2',OPTB[st.t2a].c?OPTB[st.t2a].n+(st.t2b?' y '+OPT2[st.t2b].n.toLowerCase():''):'A definir']].map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('');$('tr').textContent='Con transferencia, 10% de descuento';$('stTotal').textContent=S.n+' · '+S.cm+' cm';
   $('capL').textContent=`${S.n} · ${S.cm}×${S.cm} cm · ${W.n}`;$('capR').textContent=`Resina ${R.n.toLowerCase()} ${F.n.toLowerCase()}`;
   const sw=o=>o.c?finBg(o.c,st.f):'transparent';
   chips($('t1C'),OPT2,'t1',o=>o.c?'':o.n,sw,'');
@@ -435,7 +431,7 @@ function render(){
   $('t1V').textContent=' · '+R.n+(st.t1?' y '+OPT2[st.t1].n.toLowerCase():'');
   $('t2V').textContent=' · '+(OPTB[st.t2a].c?OPTB[st.t2a].n+(st.t2b?' y '+OPT2[st.t2b].n.toLowerCase():''):'a definir');
   grad('gA',R.c,OPT2[st.t1].c);grad('gB',OPTB[st.t2a].c||'#fff',OPT2[st.t2b].c);
-  sizeBoard();updateWa();
+  sizeBoard();updateWa();window.NL3D&&NL3D.update();
   $('fins').innerHTML=FINS.map((f,i)=>`<div class="fin"><i style="background:${finBg(R.c,i)}"></i><b>Resina ${f.n.toLowerCase()}</b><span>${f.d}</span></div>`).join('');
 }
 function updateWa(){
@@ -443,8 +439,6 @@ function updateWa(){
   const msg=`Hola! Quiero consultar por un ajedrez NL:\n• Medida: ${S.n} ${S.cm}×${S.cm} cm\n• Madera: ${W.n}\n• Resina: ${R.n}, ${F.n.toLowerCase()}\n• Equipo 1: ${R.n.toLowerCase()}${st.t1?' combinado con '+OPT2[st.t1].n.toLowerCase():''}\n• Equipo 2: ${OPTB[st.t2a].c?OPTB[st.t2a].n.toLowerCase()+(st.t2b?' combinado con '+OPT2[st.t2b].n.toLowerCase():''):'a definir'}${pref?`\n• Comentario: ${pref}`:''}\n• Precio web: ${ars(S.p)} con GOcuotas (con transferencia, 10% de descuento)\n• Demora: 15 días de fabricación + envío`;
   $('wa').href=$('wa2').href=waUrl(msg);
 }
-$('cards').innerHTML=SIZES.map((o,i)=>`<article class="card fade"><div class="ph"><img src="img/${['g7','g5','hero'][i]}.jpg" alt="Tablero de ejemplo" width="1100" height="825"></div><h3>${o.n} · ${o.cm} × ${o.cm} cm</h3><p>${o.d}</p><ul><li>${o.cm} cm de lado</li><li>32 piezas de resina</li><li>Caja de madera</li></ul><div class="pr">${ars(o.p)}<small style="display:block;font:400 14px/1.5 Lato,Calibri,sans-serif;color:var(--mute);white-space:normal;margin-top:6px">Con GOcuotas<br>Con transferencia, 10% de descuento</small></div><a class="btn out" href="#armalo" data-s="${i}">Armar este tablero</a></article>`).join('');
-$('cards').addEventListener('click',e=>{const a=e.target.closest('[data-s]');if(!a)return;st.s=+a.dataset.s;render();});
 $('cfg').addEventListener('click',e=>{const t=e.target.closest('.chip');if(!t)return;const k=t.dataset.k,was=OPTB[st.t2a].c;st[k]=+t.dataset.i;if(k==='t2a'&&!OPTB[st.t2a].c)st.t2b=0;render();if(k==='t2a'&&!!was!==!!OPTB[st.t2a].c)buildBoard();});
 $('led').addEventListener('change',e=>{st.led=e.target.checked;render();});
 $('rival').addEventListener('input',updateWa);
@@ -463,9 +457,10 @@ function renderStock(){
   const L=STOCK.filter(t=>verV||t.estado!=='vendido');
   $('stockG').innerHTML=L.map(t=>{const e=EST[t.estado]||EST.disponible;const f=(t.fotos||[]);
     return `<article class="sk${t.estado==='vendido'?' sold':''}" data-id="${esc(t.id)}"><div class="ph"><div class="rail">${f.map((p,i)=>`<button type="button" data-f="${i}" aria-label="Ver foto ${i+1} de ${esc(t.nombre)}"><img src="img/${esc(p)}.jpg" alt="${esc(t.nombre)}, foto ${i+1}" width="1100" height="825"></button>`).join('')}</div>${f.length>1?`<div class="nd">${f.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}<span class="st ${e[1]}">${e[0]}</span></div>
-    <div class="bd"><span class="id">Código ${esc(t.id)}</span><h3>${esc(t.nombre)}</h3><dl><dt>Medida</dt><dd>${/confirmar/i.test(t.medida||"")||!t.medida?"Consultar":esc(t.medida)}</dd><dt>Madera</dt><dd>${esc(t.madera)}</dd><dt>Resina</dt><dd>${esc(t.resina)}</dd><dt>Piezas</dt><dd>${esc(t.piezas)}</dd></dl>${t.detalle?`<p class="small">${esc(t.detalle)}</p>`:''}
+    <div class="bd"><span class="id">Código ${esc(t.id)}</span><h3>${esc(t.nombre)}</h3><dl><dt>Medida</dt><dd>${/confirmar/i.test(t.medida||"")||!t.medida?"Consultar":esc(t.medida)}</dd><dt>Madera</dt><dd>${esc(t.madera)}</dd></dl>${t.detalle?`<p class="small">${esc(t.detalle)}</p>`:''}
     <div class="pr">${t.precio?'$'+Number(t.precio).toLocaleString('es-AR'):'Consultar precio'}<small>${t.precio?'Con GOcuotas<br>Con transferencia, 10% de descuento':'Pagá con GOcuotas<br>Con transferencia, 10% de descuento'}</small></div>
     ${t.estado==='vendido'?'':`<a class="btn wa" href="${waUrl(`Hola! Me interesa el tablero en stock "${t.nombre}" (código ${t.id}). ¿Sigue disponible?`)}" target="_blank" rel="noopener">${t.estado==='reservado'?'Avisarme si se libera':'Lo quiero'}</a>`}</div></article>`}).join('');
+  $('stockBar').hidden=!STOCK.some(t=>t.estado==='vendido');
   const n=STOCK.filter(t=>t.estado==='disponible').length;
   $('stockMsg').textContent=n?`${n} ${n===1?'tablero disponible':'tableros disponibles'} para entrega inmediata.`:'Por ahora no hay tableros en stock. ¡Armá el tuyo a pedido!';
   document.querySelectorAll('.sk .rail').forEach(r=>r.addEventListener('scroll',()=>{const i=Math.round(r.scrollLeft/r.clientWidth);r.parentNode.querySelectorAll('.nd i').forEach((d,k)=>d.classList.toggle('on',k===i));},{passive:true}));
@@ -499,8 +494,235 @@ $('woods').innerHTML=WOODS.map(w=>`<div class="wood fade"><i style="background:r
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.fade').forEach(el=>el.classList.add('in')),2500);
+window.NLcfg=()=>({cm:SIZES[st.s].cm,wood:WOODS[st.w].n,fin:st.f,resin:RESINS[st.r].c,resinN:RESINS[st.r].n,t1:OPT2[st.t1].c,t2a:OPTB[st.t2a].c,t2aN:OPTB[st.t2a].n,t2b:OPT2[st.t2b].c,led:st.led});
 buildBoard();render();
 }
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {mergeGeometries,mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
+const stage=document.getElementById('stage');
+let renderer;
+try{
+  renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
+}catch(e){throw e}
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.92;
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const cv=renderer.domElement;cv.id='gl';
+stage.prepend(cv);stage.classList.add('gl');
+const scene=new THREE.Scene();
+const pm=new THREE.PMREMGenerator(renderer);
+scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.6;
+const cam=new THREE.PerspectiveCamera(30,1,1,500);
+const key=new THREE.DirectionalLight(0xfff4e6,2.2);key.position.set(-30,60,25);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-30,right:30,top:30,bottom:-30,near:10,far:160});key.shadow.bias=-.0004;key.shadow.radius=4;
+scene.add(key);scene.add(new THREE.HemisphereLight(0x9fb3e0,0x0a0f20,.5));
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.ShadowMaterial({opacity:.45}));
+ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+
+/* ---------- ruido y texturas ---------- */
+const hash=(x,y)=>{const s=Math.sin(x*127.1+y*311.7)*43758.5453;return s-Math.floor(s)};
+const noise=(x,y)=>{const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);
+  const a=hash(xi,yi),b=hash(xi+1,yi),c=hash(xi,yi+1),d=hash(xi+1,yi+1);return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v};
+const fbm=(x,y,o=4)=>{let s=0,a=.5,f=1;for(let i=0;i<o;i++){s+=a*noise(x*f,y*f);f*=2;a*=.5}return s};
+const hex=h=>{const n=parseInt(h.slice(1),16);return[n>>16&255,n>>8&255,n&255]};
+const WOODP={
+  'Pino':{l:'#d9be86',d:'#a8834a',lines:8,warp:.6,sharp:6,dark:.65,knots:1,fleck:0},
+  'Eucalipto':{l:'#a56f50',d:'#6e432c',lines:22,warp:.35,sharp:3,dark:.55,knots:0,fleck:0},
+  'Eucalipto quemado':{l:'#8a5a38',d:'#3e2414',lines:20,warp:.4,sharp:3,dark:.6,knots:0,fleck:0},
+  'Petiribí':{l:'#b07a39',d:'#4a2e16',lines:12,warp:.3,sharp:4,dark:.7,knots:0,fleck:0},
+  'Roble':{l:'#a89070',d:'#6d5a40',lines:18,warp:.25,sharp:5,dark:.6,knots:0,fleck:.6},
+  'Marco Pino':{l:'#e6d9b8',d:'#bfa77a',lines:7,warp:.5,sharp:8,dark:.45,knots:0,fleck:0},
+  'Marco Roble':{l:'#c9b596',d:'#8c7558',lines:16,warp:.25,sharp:5,dark:.5,knots:0,fleck:.5},
+  'Marco Eucalipto':{l:'#d4ab8a',d:'#a7785a',lines:18,warp:.3,sharp:4,dark:.45,knots:0,fleck:0},
+  'Marco Petiribí':{l:'#d6b98a',d:'#94703f',lines:12,warp:.3,sharp:5,dark:.5,knots:0,fleck:0},
+  'Marco':{l:'#ead4a6',d:'#c9a36c',lines:7,warp:.5,sharp:8,dark:.45,knots:0,fleck:0}};
+const ENDP={
+  'Pino':{l:'#c9913f',d:'#94571f',sp:55,sharp:5,dark:.7,blot:0},
+  'Eucalipto':{l:'#94593a',d:'#5e3020',sp:38,sharp:2,dark:.5,blot:0},
+  'Eucalipto quemado':{l:'#7a4a2c',d:'#352012',sp:38,sharp:2,dark:.6,blot:0},
+  'Petiribí':{l:'#a8702f',d:'#432812',sp:45,sharp:3,dark:.45,blot:.9},
+  'Roble':{l:'#93704c',d:'#5f4430',sp:32,sharp:3,dark:.55,blot:0}};
+function endTex(name){
+  if(texCache['e'+name])return texCache['e'+name];
+  const P=ENDP[name]||ENDP['Eucalipto'],S=512,c=document.createElement('canvas');c.width=c.height=S;
+  const g=c.getContext('2d'),im=g.createImageData(S,S),L=hex(P.l),D=hex(P.d),cx=S*.5,cy=S*.5,seed=name.length*7.3;
+  for(let y=0;y<S;y++)for(let x=0;x<S;x++){
+    const dx=x-cx,dy=y-cy,r=Math.hypot(dx,dy)*(1+.08*Math.sin(Math.atan2(dy,dx)*3+seed));
+    const v=r/P.sp+fbm(x/90+seed,y/90,3)*.35;
+    let t=Math.pow(.5+.5*Math.sin(v*Math.PI*2),P.sharp)*P.dark+fbm(x/5,y/5+seed,2)*.18+fbm(x/70,y/70,2)*.15;
+    if(P.blot){const b=fbm(x/90+3,y/120+seed,3);if(b>.55)t=Math.max(t,Math.min(1,(b-.55)*P.blot*6))}
+    t=Math.min(1,Math.max(0,t));const i=(y*S+x)*4;for(let k=0;k<3;k++)im.data[i+k]=L[k]+(D[k]-L[k])*t;im.data[i+3]=255}
+  g.putImageData(im,0,0);const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;tx.wrapS=tx.wrapT=THREE.RepeatWrapping;tx.anisotropy=8;
+  return texCache['e'+name]=tx}
+const texCache={};
+function woodTex(name){
+  if(texCache[name])return texCache[name];
+  const P=WOODP[name]||WOODP['Eucalipto'],W=512,H=256,c=document.createElement('canvas');c.width=W;c.height=H;
+  const g=c.getContext('2d'),im=g.createImageData(W,H),L=hex(P.l),D=hex(P.d),seed=name.length*13.7;
+  const knots=[...Array(P.knots)].map((_,i)=>[90+i*260+hash(i,seed)*80,60+hash(seed,i)*140]);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    let yy=y+fbm(x/140+seed,y/40)*P.warp*18;
+    for(const[kx,ky]of knots){const dx=(x-kx)/3.2,dy=y-ky,r=Math.hypot(dx,dy);yy+=40*Math.exp(-r*r/1800)*Math.sign(dy||1)}
+    const v=yy/H*P.lines+fbm(x/60,y/9+seed,3)*.8;
+    let t=Math.pow(.5+.5*Math.sin(v*Math.PI*2),P.sharp);
+    t=t*P.dark+fbm(x/8,y/2.5+seed,2)*.22+fbm(x/90,y/30,2)*.18;
+    for(const[kx,ky]of knots){const dx=(x-kx)/2.4,dy=y-ky,r=Math.hypot(dx,dy);if(r<14)t=Math.max(t,1-r/16)}
+    if(P.fleck){const f=noise(x/9+seed,y/1.6);if(f>.86)t-=P.fleck*(f-.86)*4}
+    t=Math.min(1,Math.max(0,t));const i=(y*W+x)*4;
+    for(let k=0;k<3;k++)im.data[i+k]=L[k]+(D[k]-L[k])*t;im.data[i+3]=255}
+  g.putImageData(im,0,0);
+  const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;tx.wrapS=tx.wrapT=THREE.RepeatWrapping;tx.anisotropy=8;
+  return texCache[name]=tx}
+function resinTex(kind){
+  if(texCache['r'+kind])return texCache['r'+kind];
+  const W=256,c=document.createElement('canvas');c.width=c.height=W;const g=c.getContext('2d'),im=g.createImageData(W,W);
+  for(let y=0;y<W;y++)for(let x=0;x<W;x++){
+    let v;
+    if(kind===1){const w=fbm(x/90+7,y/90,4)*9;const sw=.5+.5*Math.sin(x*.018+y*.006+w*2.6);v=.68+.36*Math.pow(sw,4)+.08*Math.pow(.5+.5*Math.sin(x*.05-y*.02+w*4),6)+fbm(x/30,y/30,3)*.12}
+    else if(kind===0){v=.62+fbm(x/50+3,y/50,5)*.6}
+    else v=.93+fbm(x/40,y/40,2)*.1;
+    const i=(y*W+x)*4,q=Math.min(255,v*235);im.data[i]=im.data[i+1]=im.data[i+2]=q;im.data[i+3]=255}
+  g.putImageData(im,0,0);const tx=new THREE.CanvasTexture(c);tx.colorSpace=THREE.SRGBColorSpace;tx.wrapS=tx.wrapT=THREE.RepeatWrapping;
+  return texCache['r'+kind]=tx}
+function glowTex(){const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d'),r=g.createRadialGradient(64,64,0,64,64,64);
+  r.addColorStop(0,'#fff');r.addColorStop(.45,'#ffffff80');r.addColorStop(1,'#fff0');g.fillStyle=r;g.fillRect(0,0,128,128);return new THREE.CanvasTexture(c)}
+
+const engCache={};
+function engraveTex(N,fw){const k=N+'_'+fw;if(engCache[k])return engCache[k];
+  const S=2048,O=N/2+fw,px=x=>S*(.5+x/(2*O)),c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');
+  g.fillStyle='#000';g.textAlign='center';g.textBaseline='middle';g.font='bold '+Math.round(S*fw*.42/(2*O))+'px Georgia,"Times New Roman",serif';
+  const sq=N/8,m=N/2+fw*.48;
+  for(let i=0;i<8;i++){const x=(i-3.5)*sq,L='ABCDEFGH'[i],n=String(8-i);
+    g.fillText(L,px(x),px(m));
+    g.save();g.translate(px(x),px(-m));g.rotate(Math.PI);g.fillText(L,0,0);g.restore();
+    g.fillText(n,px(-m),px(x));g.fillText(n,px(m),px(x))}
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return engCache[k]=t}
+function ringTex(N,fw){const S=512,O=N/2+fw,px=x=>S*(.5+x/(2*O)),c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');
+  g.strokeStyle='#fff';g.shadowColor='#fff';g.shadowBlur=22;g.lineWidth=6;const a=px(-N/2-.2),w=px(N/2+.2)-a;for(let i=0;i<3;i++)g.strokeRect(a,a,w,w);
+  return new THREE.CanvasTexture(c)}
+/* ---------- piezas Staunton (cm, base de 25 mm) ---------- */
+const BASE=[['M',0,0],['L',1.25,0],['L',1.25,.1],['Q',1.37,.24,1.16,.38],['Q',1.05,.42,1.1,.48],['Q',1.15,.56,.98,.62]];
+const PROF={
+ P:[...BASE,['Q',.64,.68,.62,1.1],['Q',.52,1.6,.44,2.05],['L',.48,2.08],['Q',.79,2.1,.77,2.18],['Q',.79,2.27,.5,2.3],['L',.38,2.36],['L',0,2.4],{ball:[2.92,.6]}],
+ R:[...BASE,['Q',.8,.68,.77,1.15],['Q',.66,2.2,.62,3.0],['Q',.92,3.04,.9,3.2],['Q',.88,3.31,.78,3.34],['L',.8,3.4],['Q',.88,3.8,.87,4.05],['L',0,4.05],{rook:[4.05,.87,.48]}],
+ B:[...BASE,['Q',.66,.68,.62,1.15],['Q',.48,2.2,.42,2.85],['Q',.79,2.88,.77,2.98],['Q',.79,3.09,.46,3.12],['L',.38,3.24],['C',.72,3.35,.74,3.95,.42,4.42],['Q',.22,4.66,.1,4.72],['L',0,4.72],{ball:[4.88,.18]}],
+ Q:[...BASE,['Q',.7,.68,.66,1.2],['Q',.5,2.4,.44,3.25],['Q',.85,3.28,.83,3.38],['Q',.85,3.5,.48,3.54],['L',.42,3.66],['C',.48,4.2,.7,4.6,.86,4.98],['Q',.91,5.05,.82,5.08],['L',.55,5.06],['Q',.52,5.3,.22,5.42],['L',0,5.42],{ball:[5.6,.24],crown:[5.0,.86,12,.12]}],
+ K:[...BASE,['Q',.72,.68,.68,1.2],['Q',.52,2.6,.46,3.5],['Q',.89,3.53,.87,3.64],['Q',.89,3.76,.5,3.8],['L',.44,3.92],['C',.5,4.5,.72,4.95,.82,5.3],['Q',.85,5.4,.74,5.42],['L',.58,5.42],['Q',.56,5.72,.22,5.85],['L',0,5.85],{cross:6.18}],
+ N:[...BASE,['Q',.84,.68,.82,.86],['Q',.95,.9,.92,.98],['L',.85,1.04],['L',0,1.04]]};
+function lathe(p){const P=new THREE.Path();for(const c of p.filter(a=>Array.isArray(a))){const[k,...v]=c;
+  if(k==='M')P.moveTo(...v);else if(k==='L')P.lineTo(...v);else if(k==='Q')P.quadraticCurveTo(...v);else P.bezierCurveTo(...v)}
+  const pts=P.getPoints(14).filter((q,i,a)=>!i||q.distanceTo(a[i-1])>1e-4);return new THREE.LatheGeometry(pts,56)}
+function knightHead(){
+  const s=new THREE.Shape();
+  s.moveTo(-.85,1.0);s.bezierCurveTo(-1.0,1.6,-1.05,2.3,-.92,2.9);s.bezierCurveTo(-.8,3.4,-.6,3.75,-.4,3.95);
+  s.lineTo(-.3,4.5);s.quadraticCurveTo(-.15,4.62,-.05,4.45);s.lineTo(.02,4.0);
+  s.bezierCurveTo(.3,4.0,.55,3.85,.8,3.6);s.bezierCurveTo(1.05,3.35,1.3,3.05,1.45,2.8);s.bezierCurveTo(1.56,2.6,1.46,2.42,1.28,2.4);
+  s.lineTo(1.0,2.42);s.bezierCurveTo(.85,2.3,.7,2.25,.55,2.3);s.bezierCurveTo(.4,2.2,.35,1.9,.5,1.6);s.bezierCurveTo(.7,1.3,.8,1.1,.78,1.0);s.lineTo(-.85,1.0);
+  const poly=s.getPoints(30),N=90,M=48,P=2.6,y0=1.0,y1=4.58,pos=[],idx=[];
+  const span=y=>{let lo=1e9,hi=-1e9;for(let i=0;i<poly.length;i++){const A=poly[i],B=poly[(i+1)%poly.length];
+    if((A.y-y)*(B.y-y)<=0&&A.y!==B.y){const x=A.x+(y-A.y)/(B.y-A.y)*(B.x-A.x);lo=Math.min(lo,x);hi=Math.max(hi,x)}}return[lo,hi]};
+  const wz=(x,y)=>{let w=.6*(1-.38*THREE.MathUtils.smoothstep(x,.2,1.5));if(y>3.9)w*=1-.4*THREE.MathUtils.smoothstep(y,3.9,4.3);if(y<1.4)w=Math.max(w,.62);return w};
+  for(let j=0;j<=N;j++){const y=y0+(y1-y0)*j/N;let[lo,hi]=span(Math.min(y,y1-.005));if(lo>hi){lo=hi=-.2}
+    const cx=(lo+hi)/2,ax=(hi-lo)/2;
+    for(let i=0;i<M;i++){const t=i/M*Math.PI*2,c=Math.cos(t),sn=Math.sin(t);
+      let x=cx+ax*Math.sign(c)*Math.pow(Math.abs(c),2/P);if(c<-.2&&y>1.7&&y<3.95)x-=.07*Math.pow(Math.sin(y*15),2)*(-c);const zf=Math.sign(sn)*Math.pow(Math.abs(sn),2/P);
+      pos.push(x,y,zf*wz(x,y)*(j===N?.2:1))}}
+  for(let j=0;j<N;j++)for(let i=0;i<M;i++){const a=j*M+i,b=j*M+(i+1)%M,c=a+M,d=b+M;idx.push(a,c,b,b,c,d)}
+  const top=pos.length/3;pos.push(-.17,y1+.01,0);for(let i=0;i<M;i++)idx.push(N*M+i,top,N*M+(i+1)%M);
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();
+  const parts=[g];
+  for(const sg of[-1,1]){const e=new THREE.SphereGeometry(.09,12,8),x=.55,y=3.45;e.translate(x,y,sg*wz(x,y)*.92);parts.push(e)}
+  return parts}
+function pieceGeo(t){
+  const p=PROF[t],parts=[lathe(p)];
+  for(const o of p.filter(a=>!Array.isArray(a))){
+    if(o.ball){const g=new THREE.SphereGeometry(o.ball[1],40,28);g.translate(0,o.ball[0],0);parts.push(g)}
+    if(o.crown){const[y,r,n,sz]=o.crown;for(let i=0;i<n;i++){const g=new THREE.SphereGeometry(sz,12,8),a=(i+.5)/n*Math.PI*2;g.scale(1.25,1.5,.8);g.rotateY(-a);g.translate(Math.cos(a)*r*.95,y+sz*.9,Math.sin(a)*r*.95);parts.push(g)}}
+    if(o.cross){const y=o.cross,s=new THREE.Shape(),P=[[-.09,.13],[-.17,.44],[.17,.44],[.09,.13],[.13,.09],[.42,.17],[.42,-.17],[.13,-.09],[.09,-.13],[.14,-.36],[-.14,-.36],[-.09,-.13],[-.13,-.09],[-.42,-.17],[-.42,.17],[-.13,.09]];s.moveTo(...P[0]);P.slice(1).forEach(q=>s.lineTo(...q));
+      let g=new THREE.ExtrudeGeometry(s,{depth:.16,bevelEnabled:true,bevelThickness:.04,bevelSize:.035,bevelSegments:2});g.deleteAttribute('uv');g.translate(0,y+.05,-.08);const b=new THREE.SphereGeometry(.11,16,10);b.translate(0,y+.6,0);parts.push(g,b)}
+    if(o.rook){const[y,r,h]=o.rook,gap=.075;for(let i=0;i<4;i++){const sh=new THREE.Shape();sh.absarc(0,0,r,0,Math.PI/2,false);sh.absarc(0,0,r*.5,Math.PI/2,0,true);
+      let g=new THREE.ExtrudeGeometry(sh,{depth:h,bevelEnabled:true,bevelThickness:.04,bevelSize:.04,bevelSegments:2,curveSegments:16});
+      g.deleteAttribute('uv');g.deleteAttribute('normal');g=mergeVertices(g,1e-4);g.computeVertexNormals();g.rotateX(-Math.PI/2);g.translate(gap,y,-gap);g.rotateY(i*Math.PI/2);parts.push(g)}
+      }
+  }
+  if(t==='N')parts.push(...knightHead());
+  const H={P:3.52,R:4.45,B:5.06,Q:5.84,K:6.75,N:4.45}[t];
+  const geo=mergeGeometries(parts.map(g=>{g=g.index?g.toNonIndexed():g;for(const k of Object.keys(g.attributes))if(!['position','normal'].includes(k))g.deleteAttribute(k);return g}));
+  geo.userData.H=H;return geo}
+const GEO={};for(const t of 'PRNBQK')GEO[t]=pieceGeo(t);
+function paint(geo,c1,c2){ // c1 abajo, c2 arriba, degradé suave y en diagonal
+  const pos=geo.attributes.position,n=pos.count,col=new Float32Array(n*3),A=new THREE.Color(c1),B=new THREE.Color(c2||c1),C=new THREE.Color(),H=geo.userData.H;
+  for(let i=0;i<n;i++){let h=pos.getY(i)/H+.16*pos.getX(i)/1.25-.08*pos.getZ(i)/1.25;const k=THREE.MathUtils.smoothstep(h,.3,.88);C.copy(A).lerp(B,k);col.set([C.r,C.g,C.b],i*3)}
+  const g=geo.clone();g.setAttribute('color',new THREE.BufferAttribute(col,3));return g}
+
+/* ---------- materiales ---------- */
+const lum=c=>{const x=new THREE.Color(c);return .3*x.r+.59*x.g+.11*x.b};
+function resinMat(color,fin,led){
+  const m=new THREE.MeshPhysicalMaterial({color,map:resinTex(fin),clearcoat:1,clearcoatRoughness:.04,ior:1.54});
+  if(fin===0){Object.assign(m,{transmission:.5,thickness:2.2,roughness:.06,attenuationColor:new THREE.Color(color),attenuationDistance:1.2});
+    if(led){m.emissive=new THREE.Color(color);m.emissiveIntensity=.32;m.emissiveMap=resinTex(0)}}
+  else if(fin===1){Object.assign(m,{roughness:.22,metalness:.15,sheen:.45,sheenRoughness:.4,sheenColor:new THREE.Color(color).lerp(new THREE.Color(0xffffff),.35),iridescence:.2,iridescenceIOR:1.4});
+    if(led){m.emissive=new THREE.Color(color);m.emissiveIntensity=.18}}
+  else{m.roughness=.14;if(led){m.emissive=new THREE.Color(color);m.emissiveIntensity=.06}}
+  return m}
+function pieceMat(fin,ghost,transp){
+  const m=new THREE.MeshPhysicalMaterial({vertexColors:true,clearcoat:1,clearcoatRoughness:.05,roughness:.12,ior:1.54});
+  if(ghost)return Object.assign(new THREE.MeshPhysicalMaterial({color:0xdfe6f2,roughness:.1,transmission:.9,thickness:1,transparent:true,opacity:.45}),{});
+  if(fin===0||transp)Object.assign(m,{transmission:transp?.92:.45,thickness:1.6,roughness:.05});
+  else if(fin===1)Object.assign(m,{roughness:.25,metalness:.12,sheen:.5,sheenRoughness:.35,sheenColor:new THREE.Color(0xdddddd),iridescence:.2});
+  return m}
+
+/* ---------- escena del tablero ---------- */
+const root=new THREE.Group();scene.add(root);
+const glow=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({map:glowTex(),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+glow.rotation.x=-Math.PI/2;glow.position.y=.05;scene.add(glow);
+const ROW='RNBQKBNR';let last='';
+function build(){
+  const c=window.NLcfg&&window.NLcfg();if(!c)return;
+  const sig=JSON.stringify(c);if(sig===last)return;last=sig;
+  root.clear();
+  const N=c.cm,sq=N/8,T=2.6,plH=.6,fw=3.2,fh=1.7,O=N/2+fw;
+  const fs=new THREE.Shape();fs.moveTo(-O,-O);fs.lineTo(O,-O);fs.lineTo(O,O);fs.lineTo(-O,O);fs.lineTo(-O,-O);
+  const hole=new THREE.Path(),hI=N/2+.12;hole.moveTo(-hI,-hI);hole.lineTo(-hI,hI);hole.lineTo(hI,hI);hole.lineTo(hI,-hI);hole.lineTo(-hI,-hI);fs.holes.push(hole);
+  const fg=new THREE.ExtrudeGeometry(fs,{depth:fh-.9,bevelEnabled:true,bevelThickness:.45,bevelSize:.6,bevelSegments:1});fg.rotateX(-Math.PI/2);fg.translate(0,.45,0);
+  const ft=woodTex(WOODP['Marco '+c.wood]?'Marco '+c.wood:'Marco').clone();ft.needsUpdate=true;ft.repeat.set(1/26,1/13);
+  const frame=new THREE.Mesh(fg,new THREE.MeshPhysicalMaterial({map:ft,color:0xbdbdbd,roughness:.55,clearcoat:.15}));frame.castShadow=true;frame.receiveShadow=true;root.add(frame);
+  const base=new THREE.Mesh(new THREE.BoxGeometry(N+.3,plH,N+.3),new THREE.MeshStandardMaterial({color:0x2a2018,roughness:.7}));base.position.y=plH/2;root.add(base);
+  const eng=new THREE.Mesh(new THREE.PlaneGeometry(2*O,2*O),new THREE.MeshStandardMaterial({map:engraveTex(N,fw),transparent:true,depthWrite:false,roughness:.9,color:0x1a120c,polygonOffset:true,polygonOffsetFactor:-2}));
+  eng.rotation.x=-Math.PI/2;eng.position.y=fh+.012;root.add(eng);
+  if(c.led){const rg=new THREE.Mesh(new THREE.PlaneGeometry(2*O,2*O),new THREE.MeshBasicMaterial({map:ringTex(N,fw),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+    rg.material.color.set(c.resin).multiplyScalar(c.fin===0?1:c.fin===1?.6:.35);rg.rotation.x=-Math.PI/2;rg.position.y=fh+.02;root.add(rg)}
+  const wt=woodTex(c.wood),rm=resinMat(c.resin,c.fin,c.led),bx=new THREE.BoxGeometry(sq,T,sq);
+  for(let r=0;r<8;r++)for(let k=0;k<8;k++){
+    const res=(r+k)%2===1;let m=rm;
+    if(!res){const tx=wt.clone();tx.needsUpdate=true;tx.repeat.set(.32,.32);tx.offset.set(hash(r,k),hash(k+9,r));const side=new THREE.MeshPhysicalMaterial({map:tx,color:0xc4c4c4,roughness:.42,clearcoat:.35,clearcoatRoughness:.3});
+      const et=endTex(c.wood).clone();et.needsUpdate=true;et.repeat.set(.5,.5);et.offset.set(hash(r+3,k)*.55,hash(k,r+5)*.55);et.rotation=hash(r,k+7)*6;et.center.set(.5,.5);const topm=new THREE.MeshPhysicalMaterial({map:et,color:0xc4c4c4,roughness:.35,clearcoat:.5,clearcoatRoughness:.2});m=[side,side,topm,side,side,side]}
+    const b=new THREE.Mesh(bx,m);b.position.set((k-3.5)*sq,plH+T/2,(r-3.5)*sq);b.castShadow=true;b.receiveShadow=true;root.add(b)}
+  const top=plH+T,gh=!c.t2a,pmA=pieceMat(c.fin,false,c.resinN==='Transparente'),pmB=pieceMat(c.fin,gh,c.t2aN==='Transparente');
+  const put=(t,r,k,team)=>{const g=team?paint(GEO[t],c.t2a||'#ffffff',c.t2b):paint(GEO[t],c.resin,c.t1);
+    const m=new THREE.Mesh(g,team?pmB:pmA);m.position.set((k-3.5)*sq,top,(r-3.5)*sq);m.castShadow=true;m.receiveShadow=true;
+    if(t==='N')m.rotation.y=k<4?0:Math.PI;else m.rotation.y=hash(r,k)*6;root.add(m)};
+  for(let k=0;k<8;k++){put(ROW[k],0,k,1);put('P',1,k,1);put('P',6,k,0);put(ROW[k],7,k,0)}
+  glow.visible=false;
+  dirty=true}
+/* ---------- cámara y arrastre ---------- */
+let az=-.45,el=.62,dirty=true;
+function place(){const R=104;cam.position.set(Math.sin(az)*Math.cos(el)*R,Math.sin(el)*R+2,Math.cos(az)*Math.cos(el)*R);cam.lookAt(0,4.5,0);dirty=true}
+function fit(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);cam.aspect=w/h;cam.fov=w/h<1.05?36:30;cam.updateProjectionMatrix();dirty=true}
+new ResizeObserver(fit).observe(stage);
+let dr=null;
+cv.addEventListener('pointerdown',e=>{dr={x:e.clientX,y:e.clientY,az,el,touch:e.pointerType!=='mouse'};cv.setPointerCapture(e.pointerId);stage.classList.add('drag')});
+cv.addEventListener('pointermove',e=>{if(!dr)return;az=dr.az-(e.clientX-dr.x)*.008;az=Math.max(-1.5,Math.min(1.5,az));if(!dr.touch)el=Math.max(.32,Math.min(1.15,dr.el+(e.clientY-dr.y)*.005));place()});
+const up=()=>{dr=null;stage.classList.remove('drag')};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+let vis=true;new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)dirty=true}).observe(stage);
+function loop(){requestAnimationFrame(loop);if(!vis||!dirty)return;dirty=false;renderer.render(scene,cam)}
+window.NL3D={update:()=>{build()},_t:{scene,cam,root,setView:(a,e,R)=>{az=a;el=e;cam.position.set(Math.sin(a)*Math.cos(e)*R,Math.sin(e)*R+2,Math.cos(a)*Math.cos(e)*R);cam.lookAt(0,3,10);dirty=true}}};
+fit();place();build();loop();
 </script>
 </body>
 </html>
